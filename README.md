@@ -1,3 +1,11 @@
+# 重要提醒：AIUI Studio 正式更名为：AiDoGUI Designer
+
+# 最新仓库地址：https://github.com/aidogui/aidogui-designer
+
+# 最新官网地址：https://www.aidogui.com
+
+# 群号不变
+
 # AIUI Studio
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -11,8 +19,6 @@
 | 微信群：![10.5](./assets/wechat.jpg) | QQ:![QQ群](./assets/image-20260927142912207.png) | Telegram：![Telegram](./assets/image-20260928102127697.png) |
 | ------------------------------------ | ------------------------------------------------ | ----------------------------------------------------------- |
 
-
-
 ## 📖 1.简介
 
 LVGL（Light and Versatile Graphics Library）是嵌入式领域最流行的开源 GUI 框架之一，被广泛应用于智能手表、家电面板、车载中控、工业控制屏等设备。然而，传统的 LVGL 开发流程需要在 C 代码中手动编写界面布局、样式和事件逻辑，开发效率低、调试困难、可视化程度差。
@@ -24,6 +30,7 @@ AIUI Studio 是一款面向嵌入式设备的 LVGL 界面设计工具，让您�
 ![image-20260927140953897](./assets/image-20260927140953897.png)
 
 ## 🎯 2.为什么选择 AIUI Studio
+
 - **AI 设计** —— 加入AI设计LVGL界面，用自然语言开发嵌入式界面，效率直接翻倍，关键开放接入能力，支持Codex、Claude Code、TRAE 、Cursor等外部AI工具接入，也提供内置AI助手，满足各种AI编程需求
 
 - **Figma设计稿导入** —— 首创支持Figma 设计稿一键导出到AIUI Studio工程，效率翻倍
@@ -34,7 +41,7 @@ AIUI Studio 是一款面向嵌入式设备的 LVGL 界面设计工具，让您�
 
 - **一次设计，多版本可用** —— 一套界面对接多个 LVGL 版本，改代码适配的烦恼交给工具
 
-- **数据安全** ——  完全离线可用，无需联网（可对接内网ai大模型），设计数据不出本地，保证企业数据安全
+- **数据安全** —— 完全离线可用，无需联网（可对接内网ai大模型），设计数据不出本地，保证企业数据安全
 
 - **支持多国语言**—— 软件支持中文、英文显示，无需翻译，未来还会增加更多语言
 
@@ -54,7 +61,7 @@ AIUI Studio 是一款面向嵌入式设备的 LVGL 界面设计工具，让您�
 
 ![image-20260927142433951](./assets/image-20260927142433951.png)
 
-### 🚀3.2  一键导入Figma设计稿，打通UI设计大门
+### 🚀3.2 一键导入Figma设计稿，打通UI设计大门
 
 - 通过AIUI Studio Exporter插件，一键导出Figma设计稿，通过AIUI Studio进行导入
 
@@ -67,8 +74,6 @@ AIUI Studio 是一款面向嵌入式设备的 LVGL 界面设计工具，让您�
 - 直接导入 **SquareLine Studio** 的项目，平滑迁移
 
   ![image-20260927140640221](./assets/image-20260927140640221.png)
-
-
 
 ### 🎨 3.4 拖拽式可视化设计
 
@@ -135,6 +140,7 @@ AIUI Studio 是一款面向嵌入式设备的 LVGL 界面设计工具，让您�
 - 复杂逻辑也能通过可视化方式完成
 
 ### 🔂 3.14 工程复用
+
 - 支持修改工程名称、工程存放位置
 
 - 支持复制工程，直接复刻一份工程
@@ -179,23 +185,22 @@ AIUI Studio 是一款面向嵌入式设备的 LVGL 界面设计工具，让您�
 
 ## 🎯 6.系统要求
 
-| 平台 | 最低要求 |
-|------|---------|
-| **Windows** | Windows 7 及以上 64位 |
-| **macOS** | macOS 11 (Big Sur) 及以上 |
-| **Linux** | Ubuntu 20.04+ / Debian 11+ 等主流发行版 |
+| 平台        | 最低要求                                |
+| ----------- | --------------------------------------- |
+| **Windows** | Windows 7 及以上 64位                   |
+| **macOS**   | macOS 11 (Big Sur) 及以上               |
+| **Linux**   | Ubuntu 20.04+ / Debian 11+ 等主流发行版 |
 
 通用要求：4GB 以上内存，支持 WebGL 的显卡驱动。
 
 ## 📥 7.下载安装
 
-- 官方网站：[https://aiuistudio.aiaode.com](https://aiuistudio.aiaode.com)
-- GitHub Releases：[https://github.com/fishercc/aiuistudioapp/releases](https://github.com/fishercc/aiuistudioapp/releases)
+- 官方网站：[https://aidogui.com](https://aidogui.com)
+- GitHub Releases：[https://github.com/aidogui/aidogui-designer/releases](https://github.com/aidogui/aidogui-designer/releases)
 - 网盘下载
-
   - 下载地址1：https://www.guangyapan.com/s/1951307935048769588_arkZclS8wyMtssh-
   - 下载地址2：https://pan.quark.cn/s/f49be5b058cb
-  - 下载地址3：https://pan.baidu.com/s/1ZGUfZhwFshpApFR6rHCw4A?pwd=b7ma 
+  - 下载地址3：https://pan.baidu.com/s/1ZGUfZhwFshpApFR6rHCw4A?pwd=b7ma
 
 选择对应平台的安装包，按常规方式安装即可：
 
@@ -205,26 +210,20 @@ AIUI Studio 是一款面向嵌入式设备的 LVGL 界面设计工具，让您�
 
 ## 📚 8.文档
 
-如需了解详细功能与操作说明，请访问官方网站的[文档](https://aiuistudio.aiaode.com/docs)
+如需了解详细功能与操作说明，请访问官方网站的[文档](https://aidogui.com/docs)
 
 ## 🤝 9.社区与支持
 
-- 📧 **问题反馈** —— 遇到问题或有功能建议，欢迎提交 [Issue](https://github.com/fishercc/aiuistudioapp/issues)
+- 📧 **问题反馈** —— 遇到问题或有功能建议，欢迎提交 [Issue](https://github.com/aidogui/aidogui-designer/issues)
 
-- 🌐 **官方网站** —— [https://aiuistudio.aiaode.com](https://aiuistudio.aiaode.com)
+- 🌐 **官方网站** —— [https://aidogui.com](https://aidogui.com)
 
 - 💬 **社区讨论** —— 加入我们的社区群组，共同创建好用工具，分享技术共同进步。
 
-  
-
-  |                  |                                                              |
-  | ---------------- | ------------------------------------------------------------ |
+  |                                                    |                                                                  |
+  | -------------------------------------------------- | ---------------------------------------------------------------- |
   | [QQ群：1106501552](https://qm.qq.com/q/LJDHUjT4qG) | ![image-20260927142912207](./assets/image-20260927142912207.png) |
-  | [Telegram](https://t.me/+mH7H9ZkKm30xNmY0)        |  ![Telegram](./assets/image-20260928102127697.png) |
-
-  
-
-  
+  | [Telegram](https://t.me/+mH7H9ZkKm30xNmY0)         | ![Telegram](./assets/image-20260928102127697.png)                |
 
 ## 📄 10.许可证
 

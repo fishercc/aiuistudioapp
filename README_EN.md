@@ -1,3 +1,11 @@
+# Important Notice: AIUI Studio is officially renamed to AiDoGUI Designer
+
+# Latest repository: https://github.com/aidogui/aidogui-designer
+
+# Latest official website: https://www.aidogui.com
+
+# Group numbers remain unchanged
+
 # AIUI Studio
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -9,7 +17,7 @@
 **Join our community groups and get the latest AIUI Studio features while discussing technology with other experts.**
 
 | wechat：![10.5](./assets/wechat.jpg) | QQ: ![QQ Group](./assets/image-20260927142912207.png) | Telegram:![Telegram](./assets/image-20260928102127697.png) |
-| ---- | ----------------------------------------------------- | ---------------------------------------------------------- |
+| ------------------------------------ | ----------------------------------------------------- | ---------------------------------------------------------- |
 
 ## 📖 1. Introduction
 
@@ -177,20 +185,19 @@ Create your first LVGL interface in just five minutes:
 
 ## 🎯 6. System Requirements
 
-| Platform | Minimum Requirement |
-|----------|---------------------|
-| **Windows** | Windows 7 or later (64-bit) |
-| **macOS** | macOS 11 (Big Sur) or later |
-| **Linux** | Ubuntu 20.04+ / Debian 11+ and other mainstream distributions |
+| Platform    | Minimum Requirement                                           |
+| ----------- | ------------------------------------------------------------- |
+| **Windows** | Windows 7 or later (64-bit)                                   |
+| **macOS**   | macOS 11 (Big Sur) or later                                   |
+| **Linux**   | Ubuntu 20.04+ / Debian 11+ and other mainstream distributions |
 
 General requirements: 4GB+ RAM and a WebGL-capable graphics driver.
 
 ## 📥 7. Download & Install
 
-- Official Website: [https://aiuistudio.aiaode.com](https://aiuistudio.aiaode.com)
-- GitHub Releases: [https://github.com/fishercc/aiuistudioapp/releases](https://github.com/fishercc/aiuistudioapp/releases)
+- Official Website: [https://aidogui.com](https://aidogui.com)
+- GitHub Releases: [https://github.com/aidogui/aidogui-designer/releases](https://github.com/aidogui/aidogui-designer/releases)
 - Cloud Drive Downloads
-
   - Mirror 1: https://www.guangyapan.com/s/1951307935048769588_arkZclS8wyMtssh-
   - Mirror 2: https://pan.quark.cn/s/f49be5b058cb
   - Mirror 3: https://pan.baidu.com/s/1ZGUfZhwFshpApFR6rHCw4A?pwd=b7ma
@@ -203,20 +210,20 @@ Choose the installer for your platform and install it as usual:
 
 ## 📚 8. Documentation
 
-For detailed feature descriptions and operation guides, please visit the official website [documentation](https://aiuistudio.aiaode.com/docs).
+For detailed feature descriptions and operation guides, please visit the official website [documentation](https://aidogui.com/docs).
 
 ## 🤝 9. Community and Support
 
-- 📧 **Issue Feedback** — If you encounter problems or have feature suggestions, please submit an [Issue](https://github.com/fishercc/aiuistudioapp/issues)
+- 📧 **Issue Feedback** — If you encounter problems or have feature suggestions, please submit an [Issue](https://github.com/aidogui/aidogui-designer/issues)
 
-- 🌐 **Official Website** — [https://aiuistudio.aiaode.com](https://aiuistudio.aiaode.com)
+- 🌐 **Official Website** — [https://aidogui.com](https://aidogui.com)
 
 - 💬 **Community Discussion** — Join our community groups to build great tools together, share technology, and grow together.
 
-  |                  |                                                              |
-  | ---------------- | ------------------------------------------------------------ |
+  |                                                        |                                                           |
+  | ------------------------------------------------------ | --------------------------------------------------------- |
   | [QQ Group: 1106501552](https://qm.qq.com/q/LJDHUjT4qG) | ![QQ Group QR Code](./assets/image-20260927142912207.png) |
-  | [Telegram](https://t.me/+mH7H9ZkKm30xNmY0)        | ![Telegram](./assets/image-20260928102127697.png)|
+  | [Telegram](https://t.me/+mH7H9ZkKm30xNmY0)             | ![Telegram](./assets/image-20260928102127697.png)         |
 
 ## 📄 10. License
 
